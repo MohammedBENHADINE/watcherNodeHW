@@ -4297,6 +4297,26 @@
 		)
 		(uuid "9471b68c-d644-42b6-ac4c-654b42c6908f")
 	)
+	(text_box "TO DO : \n\n- change R5 based on LED used\n- add bypass cap near TPS VINA\n\n\n\nCould add in next version : \n- low power batt monitoring with 2 mosfets and 3 res\n- gps enable circuit 1 mosfet 1 res\n- using TPS instead of LDO for high efficiency\n"
+		(exclude_from_sim no)
+		(at 330.2 22.86 0)
+		(size 132.08 86.36)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "ce8b4eb9-196e-48a7-80ac-13132634d3ac")
+	)
 	(text_box "Accelerometer"
 		(exclude_from_sim no)
 		(at 17.78 134.62 0)
@@ -4342,6 +4362,12 @@
 		(uuid "f6d1bc7f-f6dc-4159-a606-9cde404ee7f1")
 	)
 	(junction
+		(at 128.27 22.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "027d7f40-d1ae-4977-a39a-7d50725f29e0")
+	)
+	(junction
 		(at 176.53 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4370,6 +4396,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2c45b2ed-3598-4c91-b58e-c988ba4ae6af")
+	)
+	(junction
+		(at 132.08 21.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e2b6269-56c0-4c43-8aab-54872e098074")
 	)
 	(junction
 		(at 88.9 142.24)
@@ -4436,6 +4468,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7c3262fc-2261-4435-a022-6a94f3fe731e")
+	)
+	(junction
+		(at 132.08 13.97)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a2573f16-c81a-4f93-960a-ef43f8e615a3")
 	)
 	(junction
 		(at 251.46 67.31)
@@ -4543,6 +4581,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 13.97) (xy 143.51 13.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01693ddb-1354-4190-b2a1-61e5ff66a856")
+	)
+	(wire
+		(pts
 			(xy 66.04 81.28) (xy 66.04 93.98)
 		)
 		(stroke
@@ -4610,6 +4658,16 @@
 			(type default)
 		)
 		(uuid "0cb534cc-ac66-47df-8d7b-3b2c253883ab")
+	)
+	(wire
+		(pts
+			(xy 128.27 22.86) (xy 128.27 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1642dde0-b383-460d-9f6b-c6626da65b0f")
 	)
 	(wire
 		(pts
@@ -4713,16 +4771,6 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 35.56) (xy 128.27 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "314b40c8-6f55-459b-a075-ceb056ad47b6")
-	)
-	(wire
-		(pts
 			(xy 227.33 57.15) (xy 250.19 57.15)
 		)
 		(stroke
@@ -4780,6 +4828,16 @@
 			(type default)
 		)
 		(uuid "3b0219ba-6eee-4440-b24e-85128c5c169b")
+	)
+	(wire
+		(pts
+			(xy 132.08 21.59) (xy 143.51 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3bf11cd0-f6de-44a2-b00b-d8ab26889270")
 	)
 	(wire
 		(pts
@@ -4880,6 +4938,16 @@
 			(type default)
 		)
 		(uuid "6401005f-6e8a-4b40-b5b0-234094c8014b")
+	)
+	(wire
+		(pts
+			(xy 128.27 33.02) (xy 128.27 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64987999-bd71-48a6-84a4-58b10ae83903")
 	)
 	(wire
 		(pts
@@ -5273,7 +5341,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 22.86) (xy 128.27 30.48)
+			(xy 128.27 13.97) (xy 128.27 22.86)
 		)
 		(stroke
 			(width 0)
@@ -5310,6 +5378,16 @@
 			(type default)
 		)
 		(uuid "e89bb27d-4ca1-40ca-a7a2-f6619adbff83")
+	)
+	(wire
+		(pts
+			(xy 132.08 22.86) (xy 132.08 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e9f658d4-4246-4dfd-b26f-1b2bf5e0f5a4")
 	)
 	(wire
 		(pts
@@ -5350,6 +5428,16 @@
 			(type default)
 		)
 		(uuid "f1c33c34-56dd-4dce-9990-b826174a1b10")
+	)
+	(wire
+		(pts
+			(xy 128.27 13.97) (xy 132.08 13.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f20ce791-d77c-4e22-9834-31c8a0c5f627")
 	)
 	(wire
 		(pts
@@ -7294,6 +7382,103 @@
 			(project "WatcherNode"
 				(path "/b6686924-407c-4526-8296-425f5a8180a3"
 					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 132.08 17.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "52780238-9225-4fae-bf1d-38bd2684b086")
+		(property "Reference" "C11"
+			(at 135.89 16.5099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4u7"
+			(at 135.89 19.0499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 133.0452 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 132.08 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 132.08 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 132.08 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Number" "CL10A475KO8NNNC"
+			(at 132.08 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC part" "C19666"
+			(at 132.08 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "53b3eb1a-964d-4dc1-afc5-3c580e8bbdb5")
+		)
+		(pin "2"
+			(uuid "b2399ce3-6ed3-4685-a6dd-9f8654f5b220")
+		)
+		(instances
+			(project "WatcherNode"
+				(path "/b6686924-407c-4526-8296-425f5a8180a3"
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -9363,6 +9548,103 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 143.51 17.78 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c0d87492-0fbd-4823-99d0-c1078b341731")
+		(property "Reference" "C12"
+			(at 147.32 16.5099 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0u1"
+			(at 147.32 19.0499 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 144.4752 21.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 143.51 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 143.51 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "Samsung Electro-Mechanics"
+			(at 143.51 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part Number" "CL10A475KO8NNNC"
+			(at 143.51 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC part" "C19666"
+			(at 143.51 17.78 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0d55fc8f-5635-48ac-a656-b46a42c7d697")
+		)
+		(pin "2"
+			(uuid "eb93ac39-9db0-4b9c-ba74-904808aa962b")
+		)
+		(instances
+			(project "WatcherNode"
+				(path "/b6686924-407c-4526-8296-425f5a8180a3"
+					(reference "C12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 163.83 36.83 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -10254,6 +10536,73 @@
 			(project "WatcherNode"
 				(path "/b6686924-407c-4526-8296-425f5a8180a3"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 132.08 22.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dabd6ac8-82f0-4aae-98b9-964dc2389c18")
+		(property "Reference" "#PWR032"
+			(at 132.08 29.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 132.08 27.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 132.08 22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2373fcd3-e918-4afb-b451-5d987ddf6699")
+		)
+		(instances
+			(project "WatcherNode"
+				(path "/b6686924-407c-4526-8296-425f5a8180a3"
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)

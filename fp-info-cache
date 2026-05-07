@@ -1,4 +1,4 @@
-27229679766236213
+27233236124053698
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -63293,6 +63293,13 @@ HE9073A30M5R
 0
 5
 5
+HE9073A30M5R
+HE9073A33M5R
+
+
+0
+5
+5
 Heatsink
 Heatsink_35x26mm_1xFixation3mm_Fischer-SK486-35
 Heatsink, 35mm x 26mm, 1x Fixation 3mm, Fischer SK486-35
@@ -107162,6 +107169,13 @@ igbt diode module
 0
 25
 25
+USB_C_LCSC
+USB-C-SMD_TPS16-N1F1-2016-A_C52750323
+
+
+0
+16
+16
 Valve
 Valve_ECC-83-1
 Valve ECC-83-1 round pins

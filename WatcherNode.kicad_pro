@@ -51,7 +51,18 @@
           "min_clearance": 0.5
         }
       },
-      "diff_pair_dimensions": [],
+      "diff_pair_dimensions": [
+        {
+          "gap": 0.0,
+          "via_gap": 0.0,
+          "width": 0.0
+        },
+        {
+          "gap": 0.3,
+          "via_gap": 0.5,
+          "width": 0.3
+        }
+      ],
       "drc_exclusions": [],
       "meta": {
         "version": 2
@@ -117,23 +128,23 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
-        "min_connection": 0.0,
+        "min_clearance": 0.152,
+        "min_connection": 0.152,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
-        "min_hole_to_hole": 0.25,
+        "min_hole_clearance": 0.254,
+        "min_hole_to_hole": 0.254,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
         "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
+        "min_text_thickness": 0.1,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.0,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "min_track_width": 0.152,
+        "min_via_annular_width": 0.15,
+        "min_via_diameter": 0.6,
+        "solder_mask_to_copper_clearance": 0.1,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -180,7 +191,12 @@
           "td_width_to_size_filter_ratio": 0.9
         }
       ],
-      "track_widths": [],
+      "track_widths": [
+        0.0,
+        0.3,
+        0.5,
+        1.0
+      ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
           "corner_radius_percentage": 80,
@@ -207,7 +223,16 @@
           "spacing": 0.6
         }
       },
-      "via_dimensions": [],
+      "via_dimensions": [
+        {
+          "diameter": 0.0,
+          "drill": 0.0
+        },
+        {
+          "diameter": 0.7,
+          "drill": 0.3
+        }
+      ],
       "zones_allow_external_fillets": false
     },
     "ipc2581": {
@@ -226,7 +251,40 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "pin_not_driven|2070100|723900|c89cf774-1602-4fb5-9f2a-95aa66ce6db9|00000000-0000-0000-0000-000000000000|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3|",
+        ""
+      ],
+      [
+        "pin_not_driven|2273300|622300|221fed16-d34d-4d4b-847e-bf3226c74202|00000000-0000-0000-0000-000000000000|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3|",
+        ""
+      ],
+      [
+        "pin_to_pin|457200|330200|ae53e16e-66d6-4255-ac20-d9dc574d706c|919f7ccc-abb1-49f5-acb7-c0b209a6cb8c|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3",
+        ""
+      ],
+      [
+        "pin_to_pin|457200|355600|ccb2bf27-6360-47cb-bdcb-136879fe07ae|ec0806b3-6e29-4496-928a-13345edce8d3|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3",
+        ""
+      ],
+      [
+        "pin_to_pin|457200|381000|4163ee8a-77ca-441b-9cc7-7036a82f0f86|b12fd63b-eaea-4cde-86da-ecdae29665f0|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3",
+        ""
+      ],
+      [
+        "pin_to_pin|685800|330200|6c1ee21a-54c9-4b7c-a1fa-8ec84904dcd6|c8cbfd8e-0f5a-465d-b5b4-8fb27d8bb986|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3",
+        ""
+      ],
+      [
+        "pin_to_pin|685800|381000|8508f073-48e3-4aef-9406-2248fca677f4|f1ea9cec-f7ac-46d1-a7d4-2cab9f3005d7|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3",
+        ""
+      ],
+      [
+        "pin_to_pin|736600|1638300|749b5fe0-7b51-4e6c-8070-d610a2dc72dd|04f66ea6-1c66-4dc6-b97a-59d78c19e60c|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3|/b6686924-407c-4526-8296-425f5a8180a3",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -473,6 +531,60 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "bus_width": 14,
+        "line_style": 0,
+        "name": "5V",
+        "pcb_color": "rgb(255, 0, 0)",
+        "priority": 4,
+        "schematic_color": "rgb(255, 0, 0)",
+        "wire_width": 8
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "ACC",
+        "pcb_color": "rgb(0, 255, 0)",
+        "priority": 3,
+        "schematic_color": "rgb(0, 255, 0)",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "GPS",
+        "pcb_color": "rgb(255, 0, 255)",
+        "priority": 1,
+        "schematic_color": "rgb(255, 0, 255)",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "PWRGND",
+        "pcb_color": "rgb(132, 132, 132)",
+        "priority": 0,
+        "schematic_color": "rgb(132, 132, 132)",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "UART",
+        "pcb_color": "rgb(0, 0, 255)",
+        "priority": 2,
+        "schematic_color": "rgb(0, 0, 255)",
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "line_style": 0,
+        "name": "USB",
+        "pcb_color": "rgb(194, 0, 0)",
+        "priority": 5,
+        "schematic_color": "rgb(194, 0, 0)",
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -480,7 +592,48 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "USB",
+        "pattern": "USB*"
+      },
+      {
+        "netclass": "UART",
+        "pattern": "UART*"
+      },
+      {
+        "netclass": "ACC",
+        "pattern": "SDA"
+      },
+      {
+        "netclass": "ACC",
+        "pattern": "SCL"
+      },
+      {
+        "netclass": "ACC",
+        "pattern": "INT*"
+      },
+      {
+        "netclass": "GPS",
+        "pattern": "PPS"
+      },
+      {
+        "netclass": "GPS",
+        "pattern": "RX GPS"
+      },
+      {
+        "netclass": "GPS",
+        "pattern": "TX GPS"
+      },
+      {
+        "netclass": "5V",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "PWRGND",
+        "pattern": "GND"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {
